@@ -14,7 +14,7 @@ I build infrastructure for people who run AI agents.
 | [Auto_chat](link) | Trả lời chat tự động |
 | [English Test](link) | Luyện thi Tiếng Anh IELTs - Vào 10 - học 12  |
 | [Auto_veo](https://github.com/ducthoai2013-lab/auto_veo) | Veo văn thế - Kết nối Glab chạy nhiều luồng |
-| [Tên dự án 8](link) | Mô tả ngắn gọn về dự án thứ hai |
+| [Sumo](https://github.com/ducthoai2013-lab/sumo-download/releases/latest) | Phần mềm tạo ảnh & video AI cho Windows (Flow/Veo) - tải về dùng thử 30 ngày |
 | [Tên dự án 9](link) | Mô tả ngắn gọn về dự án thứ hai |
 
 
